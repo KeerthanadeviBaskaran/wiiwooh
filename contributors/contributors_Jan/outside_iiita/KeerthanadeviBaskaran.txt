@@ -1,0 +1,10 @@
+Name: Keerthanadevi Baskaran
+GitHub Username: KeerthanadeviBaskaran
+Discord: keerthanadevibaskaran
+College / Year: St. Joseph's Institute of Technology / 3rd Year B.Tech AI and Data Science
+Devices you can test on (phone model + browser): Vivo Y28s 5G + Chrome
+Something interesting about me: I enjoy building practical projects using Python, Data Science, and Machine Learning.
+
+Quick Question :
+If you could save one avenger from doomsday who will it be ?
+Doctor Doom
